@@ -1,0 +1,13 @@
+interface:
+  display_name: 575 俳句吐槽
+  short_description: 把任意一件事写成五七五中文俳句，用「最XX」吐槽，四行一韵到底
+  default_prompt: 用 $haiku-575 把我讲的事写成五七五俳句，第四行用「最XX」吐槽，四行都押同一个韵。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

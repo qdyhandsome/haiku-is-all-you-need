@@ -1,5 +1,9 @@
 # 俳句is all you need
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a1ed9aa9-105c-4625-9ea4-d161c812001e" alt="俳神坐着，手捧《俳句 is all you need》论文" width="360">
+</p>
+
 把一件事写成四行中文俳句。前三行用 **5、7、5** 个汉字讲故事，第四行用 **「最」加两个字** 补刀。四行按普通话押同一个韵，声调不限。
 
 > 改稿到破晓  
